@@ -50,4 +50,6 @@ dropzone.on('removedfile',function(){
  * allow your team to quickly build robust real-time web applications.
  */
 
+console.log("HERE",dropzone)
+
 import './echo';
